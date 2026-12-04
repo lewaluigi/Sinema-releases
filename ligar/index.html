@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-RHP6XQz9LguWkT+x7+Th+epHYL3Vc3DDeLghh7ivSok='; connect-src https://ntfy.sh; base-uri 'none'; form-action 'none'">
+<title>Sinema · Configurar a TV</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#0e0c0a;color:#f3eee6;margin:0;padding:20px;max-width:520px}
+h1{font-size:24px;margin:8px 0 6px}
+p{font-size:16px;line-height:1.45;color:#c9c1b6}
+label{display:block;margin:14px 0 4px;color:#c9c1b6;font-size:15px}
+input{width:100%;box-sizing:border-box;font-size:17px;padding:12px;border-radius:8px;border:1px solid #555;background:#1a1714;color:#f3eee6}
+button{margin-top:20px;width:100%;min-height:58px;font-size:20px;font-weight:bold;padding:15px;border:0;border-radius:29px;background:#f3d9b1;color:#0e0c0a;touch-action:manipulation;transition:transform .08s,opacity .15s}
+button:active{transform:scale(.97);background:#e6c493}
+button:disabled{opacity:.6}
+details{margin-top:24px}
+summary{font-size:18px;color:#f3d9b1;padding:8px 0}
+a{color:#f3d9b1}
+.n{color:#ffb4a8;background:#3a1d18;border-radius:8px;padding:12px;margin:14px 0;font-size:17px}
+.ok{font-size:28px;color:#9fe0a8}
+.s{font-size:13px;color:#8d857a;margin-top:28px}
+</style>
+</head>
+<body>
+<main id="app"><h1>Sinema</h1><p>A preparar…</p></main>
+<p class="s">O que escrever é cifrado neste telemóvel e só a sua TV o consegue ler. Esta página não guarda nada.</p>
+<script>
+(function () {
+  'use strict';
+  // Format shared with the app (Relay.kt): base64url without padding of IV (12) ‖ ciphertext ‖ tag (16), AES-256-GCM,
+  // additional data "sinema:<id>:p" from the phone and "sinema:<id>:t" from the TV. The key is only ever in the
+  // address's fragment (#…), which the browser never sends to any server.
+  var NTFY = 'https://ntfy.sh/';
+  var MAX = 3500;
+  var WAIT_MS = 60000;
+  var app = document.getElementById('app');
+  var enc = new TextEncoder(), dec = new TextDecoder();
+
+  function el(tag, attrs, children) {
+    var e = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) { if (k === 'text') e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]); });
+    (children || []).forEach(function (c) { e.appendChild(c); });
+    return e;
+  }
+  function show() { app.textContent = ''; for (var i = 0; i < arguments.length; i++) app.appendChild(arguments[i]); }
+  function fail(title, words) { show(el('h1', { text: title }), el('p', { text: words })); }
+
+  function toB64u(bytes) {
+    var s = ''; for (var i = 0; i < bytes.length; i++) s += String.fromCharCode(bytes[i]);
+    return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  function fromB64u(text) {
+    if (!/^[A-Za-z0-9_-]*$/.test(text)) return null;
+    var s = text.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '=';
+    try { var bin = atob(s); var out = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i); return out; } catch (e) { return null; }
+  }
+
+  var parts = location.hash.replace(/^#/, '').split('.');
+  var id = parts[0] || '', rawKey = fromB64u(parts[1] || ''), kind = parts[2] || '';
+  if (!/^[A-Za-z0-9_-]{22}$/.test(id) || !rawKey || rawKey.length !== 32 || ['iptv', 'omdb', 'addon'].indexOf(kind) < 0) {
+    fail('Código incompleto', 'Leia outra vez o QR que está na TV (Configurar pelo telemóvel).');
+    return;
+  }
+  if (!window.crypto || !crypto.subtle) {
+    fail('Navegador sem cifra', 'Este navegador não consegue cifrar. Abra o QR no Chrome ou no Safari, ou use “Usar a rede de casa” na TV.');
+    return;
+  }
+
+  function aad(from) { return enc.encode('sinema:' + id + ':' + from); }
+  var keyPromise = crypto.subtle.importKey('raw', rawKey, { name: 'AES-GCM' }, false, ['encrypt', 'decrypt']);
+
+  function seal(plain) {
+    var iv = crypto.getRandomValues(new Uint8Array(12));
+    return keyPromise.then(function (key) {
+      return crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv, additionalData: aad('p'), tagLength: 128 }, key, enc.encode(plain));
+    }).then(function (ct) {
+      var all = new Uint8Array(12 + ct.byteLength); all.set(iv, 0); all.set(new Uint8Array(ct), 12);
+      return toB64u(all);
+    });
+  }
+  function open(text) {
+    var all = fromB64u((text || '').trim());
+    if (!all || all.length < 28) return Promise.resolve(null);
+    return keyPromise.then(function (key) {
+      return crypto.subtle.decrypt({ name: 'AES-GCM', iv: all.slice(0, 12), additionalData: aad('t'), tagLength: 128 }, key, all.slice(12));
+    }).then(function (pt) { return dec.decode(pt); }, function () { return null; });
+  }
+
+  // ---------- the TV's answers (heard from the start, so only answers to what's sent now count) ----------
+  var waiting = null, seen = {};
+  var events = new EventSource(NTFY + id + '-r/sse');
+  events.onmessage = function (m) {
+    var d; try { d = JSON.parse(m.data); } catch (e) { return; }
+    if (d.event !== 'message' || seen[d.id]) return;
+    seen[d.id] = true;
+    open(d.message).then(function (plain) {
+      if (plain === null || !waiting) return;
+      var a; try { a = JSON.parse(plain); } catch (e) { return; }
+      var w = waiting; waiting = null; clearTimeout(w.timer);
+      if (a.ok === true) { events.close(); show(el('h1', { 'class': 'ok', text: 'Recebido na TV ✓' }), el('p', { text: 'Pode fechar esta página. A TV já tem a configuração.' })); }
+      else w.problem(typeof a.error === 'string' && a.error ? a.error : 'A TV não conseguiu usar o que enviou. Nada foi alterado.');
+    });
+  };
+
+  // ---------- the form ----------
+  function input(name, opts) {
+    opts = opts || {};
+    var i = el('input', { name: name, type: opts.secret ? 'password' : 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false' });
+    if (opts.url) i.setAttribute('inputmode', 'url');
+    if (opts.hint) i.setAttribute('placeholder', opts.hint);
+    return i;
+  }
+  function form(fields, mode) {
+    var f = el('form', { novalidate: '' });
+    if (mode) f.appendChild(el('input', { type: 'hidden', name: 'mode', value: mode }));
+    fields.forEach(function (x) { f.appendChild(el('label', { text: x[0] })); f.appendChild(x[1]); });
+    var b = el('button', { type: 'submit', text: 'Enviar' });
+    f.appendChild(b);
+    f.addEventListener('submit', function (ev) { ev.preventDefault(); send(f, b); });
+    return f;
+  }
+  var note = el('p', { 'class': 'n', role: 'alert' }); note.hidden = true;
+  function problem(words) { note.textContent = words; note.hidden = false; note.scrollIntoView({ block: 'center' }); }
+
+  function send(f, button) {
+    if (waiting) return;
+    var fields = {};
+    Array.prototype.forEach.call(f.elements, function (e) {
+      // Only the ends trimmed: the TV checks what's left (a space inside an address is refused there, with a message).
+      if (e.name) fields[e.name] = e.name === 'password' ? e.value : e.value.trim();
+    });
+    note.hidden = true;
+    button.disabled = true; button.textContent = 'A enviar e a experimentar na TV…';
+    function again(words) { button.disabled = false; button.textContent = 'Enviar'; problem(words); }
+    seal(JSON.stringify({ v: 1, kind: kind, fields: fields })).then(function (sealed) {
+      if (sealed.length > MAX) { again('É demasiado longo para enviar. Confirme o que escreveu.'); return; }
+      waiting = { problem: again, timer: setTimeout(function () {
+        waiting = null;
+        again('A TV não respondeu. Confirme que a janela do QR continua aberta na TV e tente outra vez.');
+      }, WAIT_MS) };
+      return fetch(NTFY + id, { method: 'POST', body: sealed, cache: 'no-store', referrerPolicy: 'no-referrer' }).then(function (r) {
+        if (!r.ok) throw new Error('relay');
+      });
+    }).catch(function () {
+      if (waiting) { clearTimeout(waiting.timer); waiting = null; }
+      again('Não foi possível enviar. Confirme a ligação à Internet do telemóvel e tente outra vez.');
+    });
+  }
+
+  if (kind === 'iptv') {
+    show(el('h1', { text: 'Configurar a IPTV' }), note,
+      form([['Endereço da lista (M3U)', input('m3u', { url: true, hint: 'https://…/lista.m3u' })],
+            ['Guia de TV (EPG, opcional)', input('epg', { url: true, hint: 'https://…/guia.xml' })]], 'm3u'),
+      el('details', {}, [el('summary', { text: 'Ou com a conta do fornecedor (Xtream)' }),
+        form([['Servidor', input('server', { url: true, hint: 'http://servidor:8080' })],
+              ['Utilizador', input('user')], ['Palavra-passe', input('password', { secret: true })]], 'xtream')]));
+  } else if (kind === 'omdb') {
+    var intro = el('p', {}, [document.createTextNode('Para a nota do Rotten Tomatoes. Peça uma chave grátis em '),
+      el('a', { href: 'https://www.omdbapi.com/apikey.aspx', rel: 'noreferrer', text: 'omdbapi.com/apikey.aspx' }),
+      document.createTextNode(' (chega por email).')]);
+    show(el('h1', { text: 'Chave OMDb' }), intro, note, form([['Chave', input('omdb')]]));
+  } else {
+    show(el('h1', { text: 'Adicionar add-on' }), note, form([['Endereço do add-on', input('addon', { url: true, hint: 'https://…/manifest.json' })]]));
+  }
+})();
+</script>
+</body>
+</html>
