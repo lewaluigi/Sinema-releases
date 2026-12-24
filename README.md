@@ -2,7 +2,7 @@
 
 Versões para instalar do Sinema, a app de Android TV. O código é privado; aqui ficam só os ficheiros de instalação.
 
-**Últimas versões:** Android TV 1.14.46 · Windows 1.6.4
+**Últimas versões:** Android TV 1.14.47 · Windows 1.6.4
 
 **Instalar numa Android TV / Google TV / Nvidia Shield**
 
