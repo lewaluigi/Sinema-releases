@@ -1,0 +1,90 @@
+#EXTM3U
+# Sinema: canais gratuitos (EUA), de emissões das próprias estações ou de serviços gratuitos, testados a tocar em 2026-12-25.
+# Canais pagos e cópias de servidores desconhecidos não entram.
+
+#EXTINF:-1 group-title="Notícias" tvg-id="ABC.News.Live.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",ABC News Live
+https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="CBSNews247.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png",CBS News 24/7
+https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="NBCNewsNOW.us" tvg-logo="https://i.imgur.com/JZt2qh5.png",NBC News NOW
+https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="LiveNOWfromFOX.us" tvg-logo="https://i.imgur.com/1JnyzHv.png",LiveNOW from FOX
+https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="BloombergTV.us" tvg-logo="https://i.imgur.com/OuogLHx.png",Bloomberg TV
+https://bloomberg.com/media-manifest/streams/us.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="USATODAY.us" tvg-logo="https://i.imgur.com/37K0AZX.png",USA TODAY
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-plex/playlist.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="ReutersTV.us" tvg-logo="https://i.imgur.com/6eQ2nCJ.png",Reuters TV
+https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="CheddarNews.us" tvg-logo="https://i.imgur.com/tuP9GW8.png",Cheddar News
+https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="FoxWeather.us" tvg-logo="https://lh3.googleusercontent.com/_MLPVWviF17NG-_Wrd0M-nCTeBMBmimUp21LMqSfayg0UGbxQw8NQtk2R8pI3FAVHwdAcs67_5_hXQ",Fox Weather
+https://247wlive.foxweather.com/stream/index.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="WeatherNation.us" tvg-logo="https://i.imgur.com/XP817GN.png",WeatherNation
+https://aka-live1050.delivery.roku.com/90ba101a-eef0-4c48-b464-b5ef935b5dcb/t2-origin/out/v1/live.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="EuronewsEnglish.fr" tvg-logo="https://a.jsrdn.com/hls/22886/euronews/extras/1080_logo.png",Euronews English
+https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="Court.TV.us2" tvg-logo="https://i.imgur.com/jOKA735.png",Court TV
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
+
+#EXTINF:-1 group-title="Desporto" tvg-id="Pac12Insider.us" tvg-logo="https://i.imgur.com/736QREy.png",Pac-12 Insider
+https://pac12-firetv.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Desporto" tvg-id="SportsGrid.us2" tvg-logo="https://i.imgur.com/ulGKX30.png",SportsGrid
+https://sportsgrid-tribal.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Desporto" tvg-id="OutsideTV.us" tvg-logo="https://i.imgur.com/0UMmG41.png",Outside TV
+https://outsidetv-firetv.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Infantil" tvg-id="PBS.KIDS.HD.us2" tvg-logo="https://i.imgur.com/fg8c9WK.png",PBS Kids
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+
+#EXTINF:-1 group-title="Infantil" tvg-id="Kartoon.Channel.us2" tvg-logo="https://i.imgur.com/1luzP3T.png",Kartoon Channel!
+https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Filmes" tvg-id="MovieSphere.us" tvg-logo="https://i.imgur.com/0sfk3yp.png",MovieSphere
+https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8
+
+#EXTINF:-1 group-title="Filmes" tvg-id="GravitasMovies.us" tvg-logo="https://i.imgur.com/H2hD4vT.png",Gravitas Movies
+https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
+
+#EXTINF:-1 group-title="Séries" tvg-id="MST3K.us" tvg-logo="https://i.imgur.com/2LSdcga.png",MST3K
+https://mst3k-roku.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Séries" tvg-id="JohnnyCarsonTV.us" tvg-logo="https://i.imgur.com/KBTqpJ7.png",Johnny Carson TV
+https://vizioaaaa-johnnycarson-vizio-8fyqr.amagi.tv/playlist/vizioAAAA-johnnycarson-vizio/playlist.m3u8
+
+#EXTINF:-1 group-title="Documentários" tvg-id="InsideCrime.us" tvg-logo="https://i.imgur.com/wvQYWsj.png",Inside Crime
+https://aenetworks-insidecrime-rakuten.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Entretenimento" tvg-id="Estrella.TV.us2" tvg-logo="https://i.imgur.com/IZxjnyp.png",Estrella TV
+https://estrellatv-oando.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Entretenimento" tvg-id="Buzzr.us" tvg-logo="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/122019/buzzr-01.png?XpxREagj3UuXaSkmg8dIrgARuDpSggra&itok=lEDMDvuS",Buzzr
+https://buzzrota-ono.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Lifestyle" tvg-id="Tastemade.us2" tvg-logo="https://i.imgur.com/xP7Ehn8.png",Tastemade
+https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Lifestyle" tvg-id="TheDesignNetwork.us" tvg-logo="https://i.imgur.com/J5YJ3r3.png",The Design Network
+https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist/amg00441-thedesignnetworkllcfast-thedesignnetwork-rakutenus/playlist.m3u8
+
+#EXTINF:-1 group-title="Lifestyle" tvg-id="bonappetit.us" tvg-logo="https://i.imgur.com/YhFFxlE.png",Bon Appétit
+https://bonappetit-samsung.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Música" tvg-id="Vevo.Pop.us2" tvg-logo="https://i.imgur.com/dZHktKR.png",Vevo Pop
+https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
+
+#EXTINF:-1 group-title="Religião" tvg-id="CatholicTV.us" tvg-logo="https://i.imgur.com/EL0rWD3.png",CatholicTV
+https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8

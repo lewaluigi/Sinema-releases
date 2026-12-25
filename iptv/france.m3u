@@ -1,0 +1,69 @@
+#EXTM3U
+# Sinema: canais gratuitos (França), de emissões das próprias estações ou de serviços gratuitos, testados a tocar em 2026-12-25.
+# Canais pagos e cópias de servidores desconhecidos não entram.
+
+#EXTINF:-1 group-title="Notícias" tvg-id="France.24.fr" tvg-logo="https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540",France 24
+https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="EuroNews.fr" tvg-logo="https://i.imgur.com/5A0Wnrv.png",Euronews
+https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="BFM.TV.fr" tvg-logo="https://i.imgur.com/YJCcczD.png",BFM TV
+https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="BFM2.fr" tvg-logo="https://alloforfait.fr/wp-content/uploads/2024/03/logo-bfm2-300x200.jpg",BFM 2
+https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="BFM.Business.fr" tvg-logo="https://i.imgur.com/psqIHn4.png",BFM Business
+https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="BFM.Lyon.fr" tvg-logo="https://i.imgur.com/0uiiZRo.png",BFM Lyon
+https://live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="AfricanewsFrench.fr" tvg-logo="https://i.imgur.com/5UxU4zc.png",Africanews
+https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="Africa.24.fr" tvg-logo="https://africa24tv.com/wp-content/uploads/2021/09/logo.png",Africa 24
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="LeFigaroTVIledeFrance.fr" tvg-logo="https://i.imgur.com/a8RuRUQ.png",Le Figaro TV Île-de-France
+https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="Vià.MATÉLÉ.fr" tvg-logo="https://i.imgur.com/XVCV9rj.png",viàMATÉLÉ
+https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="Puissance.TV.fr" tvg-logo="https://pbs.twimg.com/profile_images/1274572654016675842/A6v8Qo_X_400x400.jpg",Puissance TV
+https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8
+
+#EXTINF:-1 group-title="Lifestyle" tvg-id="TV5MONDEChefs.fr" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9adadebc-556e-4510-a632-ee532eb5863b/LOGO_PLEX_CHEFS_1500X1000_WHITE.png",TV5MONDE Chefs
+https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
+
+#EXTINF:-1 group-title="Séries" tvg-id="FrequenceNovelas.fr" tvg-logo="https://i.imgur.com/fEjNAps.png",Fréquence Novelas
+https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
+
+#EXTINF:-1 group-title="Filmes" tvg-id="CineNanar.fr" tvg-logo="https://i.imgur.com/YnUZd3W.png",Ciné Nanar
+https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Filmes" tvg-id="CineWestern.fr" tvg-logo="https://i.imgur.com/tteOFkL.png",Ciné Western
+https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
+
+#EXTINF:-1 group-title="Filmes" tvg-id="ScreamIN.fr" tvg-logo="https://i.imgur.com/tGmKbil.png",ScreamIN
+https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
+
+#EXTINF:-1 group-title="Desporto" tvg-id="Africa24Sport.fr" tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1",Africa 24 Sport
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+
+#EXTINF:-1 group-title="Desporto" tvg-id="TraceSportStars.fr" tvg-logo="https://i.imgur.com/FabFP5A.png",Trace Sport Stars
+https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Música" tvg-id="Trace.Urban.fr" tvg-logo="https://i.imgur.com/DLIbUMx.png",Trace Urban
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Música" tvg-id="Trace.Latina.fr" tvg-logo="https://i.imgur.com/CUVAi4u.png",Trace Latina
+https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Música" tvg-id="QwestTV.fr" tvg-logo="https://i.imgur.com/DjgNNHK.png",Qwest TV
+https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8
+
+#EXTINF:-1 group-title="Música" tvg-id="DBMTV.fr" tvg-logo="https://i.imgur.com/ab6p2SW.png",DBM TV
+https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8

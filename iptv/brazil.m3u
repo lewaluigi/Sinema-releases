@@ -1,0 +1,63 @@
+#EXTM3U
+# Sinema: canais gratuitos (Brasil), de emissões das próprias estações ou de serviços gratuitos, testados a tocar em 2026-12-25.
+# Canais pagos e cópias de servidores desconhecidos não entram.
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="TV.Brasil.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png",TV Brasil
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="TV.Cultura.br" tvg-logo="https://i.ibb.co/nm0jXMM/cultura-3x.png",TV Cultura
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="SBT.br" tvg-logo="https://i.imgur.com/tc1ALuu.png",SBT
+https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="SBTInterior.br" tvg-logo="https://i.imgur.com/IkZfa4j.png",SBT Interior
+https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="TVGuara.br" tvg-logo="https://i.imgur.com/8PErNBT.png",TV Guará
+https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="TVPetropolis.br" tvg-logo="https://web2.petropolis.rj.gov.br/imc/film-commission/uploads/profissional/perfil/785b645d9c574b4d88504a85dbd6ef37.png",TV Petrópolis
+https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="TVBrusque.br" tvg-logo="https://i.imgur.com/J2EAZPS.png",TV Brusque
+https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="TVMaisMarica.br" tvg-logo="https://i.imgur.com/lgCRX7q.png",TV Mais Maricá
+https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="SOUTV.br" tvg-logo="https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png",SOU TV
+https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="Record.News.br" tvg-logo="https://i.imgur.com/HZDRG0K.png",Record News
+https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="TerraViva.br" tvg-logo="https://i.imgur.com/wnYsE3O.png",Terra Viva
+https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="TCM10HD.br" tvg-logo="https://i.imgur.com/aMuMVvB.png",TCM 10
+https://live.tcm10.com.br/tcm10hd/stream.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="EuronewsPortuguese.fr" tvg-logo="https://i.imgur.com/8t9mdg9.png",Euronews em português
+https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
+
+#EXTINF:-1 group-title="Religião" tvg-id="TV.Aparecida.(aberta).br" tvg-logo="https://i.imgur.com/kxrja0X.png",TV Aparecida
+https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
+
+#EXTINF:-1 group-title="Religião" tvg-id="TVPaiEterno.br" tvg-logo="https://i.imgur.com/iuoXchN.png",TV Pai Eterno
+https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8
+
+#EXTINF:-1 group-title="Religião" tvg-id="TVPadreCicero.br" tvg-logo="https://i.imgur.com/Y7b29VG.png",TV Padre Cícero
+https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
+
+#EXTINF:-1 group-title="Institucional" tvg-id="CanalGov.br" tvg-logo="https://i.imgur.com/rHPY0Yv.png",Canal Gov
+https://canalgov-stream.ebc.com.br/index.m3u8
+
+#EXTINF:-1 group-title="Cultura" tvg-id="TVUFOP.br" tvg-logo="https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png",TV UFOP
+https://app.tvufop.com.br/hls/tvufop.m3u8
+
+#EXTINF:-1 group-title="Música" tvg-id="TraceBrazuca.fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b7/Trace_Brasil_logo.PNG",Trace Brazuca
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
+
+#EXTINF:-1 group-title="Entretenimento" tvg-id="PetloversTV.br" tvg-logo="https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png",Petlovers TV
+https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8

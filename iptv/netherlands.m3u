@@ -1,0 +1,72 @@
+#EXTM3U
+# Sinema: canais gratuitos (Países Baixos), de emissões das próprias estações ou de serviços gratuitos, testados a tocar em 2026-12-25.
+# Canais pagos e cópias de servidores desconhecidos não entram.
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="Omroep.Brabant.nl" tvg-logo="https://i.imgur.com/KLYsKKC.png",Omroep Brabant
+https://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/tv/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="Omroep.Flevoland.nl" tvg-logo="https://i.imgur.com/rF4MTYD.png",Omroep Flevoland
+https://d5ms27yy6exnf.cloudfront.net/live/omroepflevoland/tv/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="Omroep.Gelderland.nl" tvg-logo="https://i.imgur.com/G08hKit.png",Omroep Gelderland
+https://d2od87akyl46nm.cloudfront.net/live/omroepgelderland/tvgelderland-hls/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="OmroepWest.nl" tvg-logo="https://i.imgur.com/5IDb9fk.png",Omroep West
+https://d1axml5ozykh3g.cloudfront.net/live/omroepwest/tv/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="Omroep.Zeeland.nl" tvg-logo="https://i.imgur.com/3c3QUSn.png",Omroep Zeeland
+https://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="Omrop.Fryslân.nl" tvg-logo="https://i.imgur.com/khacDTU.png",Omrop Fryslân
+https://s-d15f8b0b.b.cdn.bluebillywig.com/live/omropfryslan/f8f68bd5/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="L1.TV.nl" tvg-logo="https://i.imgur.com/SDD5KS5.png",L1mburg
+https://d34pj260kw1xmk.cloudfront.net/live/l1/tv/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="RTV.Drenthe.nl" tvg-logo="https://i.imgur.com/UBQCjnG.png",RTV Drenthe
+https://cdn.rtvdrenthe.nl/live/rtvdrenthe/tv/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="RTV.Noord.nl" tvg-logo="https://i.imgur.com/l92Cb6H.png",RTV Noord
+https://media.rtvnoord.nl/live/rtvnoord/tv/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="RTVOost.nl" tvg-logo="https://i.imgur.com/nTR6q9H.png",RTV Oost
+https://d34cg2bnc08ruf.cloudfront.net/live/rtvoost/tv/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="RTV.Rijnmond.nl" tvg-logo="https://i.imgur.com/fJTs9xH.png",RTV Rijnmond
+https://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="RTV.Utrecht.nl" tvg-logo="https://i.imgur.com/nrvs30l.png",RTV Utrecht
+https://d18rwjdhpr8dcw.cloudfront.net/live/rtvutrecht/rtvutrecht/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="OOGTV.nl" tvg-logo="https://i.imgur.com/WzxY0PL.png",OOG TV
+https://d1xcc1603wntzx.cloudfront.net/nlpo/clr-nlpo/oogtv/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="Studio040TV.nl" tvg-logo="https://i.imgur.com/NBludRL.png",Studio040
+https://d591ovpa48r6h.cloudfront.net/nlpo/clr-nlpo/studio040tv/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="OmroepVenlo.nl" tvg-logo="https://i.imgur.com/zjDZdmM.png",Omroep Venlo
+https://d2pqcu7r58rgg1.cloudfront.net/nlpo/clr-nlpo/omroepvenlo/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="Haarlem105TV.nl" tvg-logo="https://i.imgur.com/xyOVVZ0.png",Haarlem105
+https://d2qm50imcbcfqx.cloudfront.net/nlpo/clr-nlpo/haarlem105/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="A1TV.nl" tvg-logo="https://i.imgur.com/JZ1oTM2.png",A1 TV
+https://stream.a1mediagroep.nl/hls/a1tv.m3u8
+
+#EXTINF:-1 group-title="Música" tvg-id="Radio538.nl" tvg-logo="https://i.imgur.com/sd7BX9H.png",Radio 538
+https://radio538.prd1.talpatvcdn.nl/22e9bbf9616547d7bc162c993009c533/index.m3u8
+
+#EXTINF:-1 group-title="Música" tvg-id="Qmusic.nl" tvg-logo="https://i.imgur.com/fMTuqDu.png",Qmusic
+https://stream.qmusic.nl/qmusic/videohls.m3u8
+
+#EXTINF:-1 group-title="Música" tvg-id="RadioNLTV.nl" tvg-logo="https://i.imgur.com/TVaMJYB.png",RadioNL TV
+https://stream.radionl.tv/radionltv/radionltv/playlist.m3u8
+
+#EXTINF:-1 group-title="Documentários" tvg-id="InWonder.nl" tvg-logo="https://cdn.uc.assets.prezly.com/1e0b2617-b145-4489-9d63-ba8438489f26/InWonder_portrait-black.png",InWonder
+https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8
+
+#EXTINF:-1 group-title="Documentários" tvg-id="INWILD.nl" tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png",InWild
+https://amg00861-terninternation-inwild-samsungau-3qrga.amagi.tv/playlist/amg00861-terninternation-inwild-samsungau/playlist.m3u8
+
+#EXTINF:-1 group-title="Lifestyle" tvg-id="INTRAVEL.nl" tvg-logo="https://cdn.uc.assets.prezly.com/394f887e-bb39-4228-b126-93914e375b13/-/preview/2000x2000/-/resize/1600/INTRAVEL_PortraitColor.png",InTravel
+https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8

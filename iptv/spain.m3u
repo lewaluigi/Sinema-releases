@@ -1,0 +1,108 @@
+#EXTM3U
+# Sinema: canais gratuitos (Espanha), de emissões das próprias estações ou de serviços gratuitos, testados a tocar em 2026-12-25.
+# Canais pagos e cópias de servidores desconhecidos não entram.
+
+#EXTINF:-1 group-title="Notícias" tvg-id="24Horas.es" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png",24 Horas
+https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="24HorasCatalunya.es" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png",24 Horas Catalunya
+https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="24HorasCanarias.es" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png",24 Horas Canarias
+https://rtvelivestream.rtve.es/rtvesec/can/24h_can_main_dvr.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="3CatInfo.es" tvg-logo="https://statics.3cat.cat/img/logos/3CatInfo_negre.svg",3CatInfo
+https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="ElPaisTV.es" tvg-logo="https://i.imgur.com/JzAzsft.png",El País TV
+https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="Negocios.TV.es" tvg-logo="https://i.imgur.com/yNRipxu.png",Negocios TV
+https://negociostv-negociostv-samsunges.amagi.tv/hls/amagi_hls_data_negociost-negociostv-samsunges/CDN/playlist.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="France.24.es" tvg-logo="https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540",France 24 en español
+https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
+
+#EXTINF:-1 group-title="Notícias" tvg-id="EuronewsSpanish.fr" tvg-logo="https://a.jsrdn.com/hls/22886/euronews-spa/extras/1080_logo.png",Euronews en español
+https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="Canal.Sur.Andalucía.es" tvg-logo="https://i.imgur.com/lznnA4v.png",Canal Sur Andalucía
+https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="GaliciaTVEuropa.es" tvg-logo="https://i.imgur.com/dvkzH8n.png",Galicia TV Europa
+https://crtvg-europa.flumotion.cloud/playlist.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="ETB1.ON.es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/52/Logo_ETB1_On_2026.svg",ETB1 On
+https://cdn1.etbon.eus/etb1on/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="ETB2.ON.es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Logo_ETB2_On_2026.svg",ETB2 On
+https://cdn1.etbon.eus/etb2on/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="CanalExtremadura.es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/CEXMA_new.png/500px-CEXMA_new.png",Canal Extremadura
+https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="BonDiaTV.es" tvg-logo="https://i.imgur.com/VgRCu2U.png",Bon Dia TV
+https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="El.Toro.TV.es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/93/Eltorotv.png",El Toro TV
+https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="Huelva.TV.es" tvg-logo="https://i.imgur.com/hEnpvKj.png",Huelva TV
+https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="AtlanticoTelevision.es" tvg-logo="https://i.imgur.com/JB5QkAw.png",Atlántico Televisión
+https://live.atlanticotelevision.com/hls/hi/index.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="TeleSafor.es" tvg-logo="https://i.imgur.com/EowJfr0.png",Tele Safor
+https://video.telesafor.com/hls/video.m3u8
+
+#EXTINF:-1 group-title="Generalistas" tvg-id="AlcarriaTV.es" tvg-logo="https://i.imgur.com/pzJAYan.png",Alcarria TV
+https://cls.alcarria.tv/alcarriatv/livestream/playlist.m3u8
+
+#EXTINF:-1 group-title="Cultura" tvg-id="El33.es" tvg-logo="https://i.imgur.com/frKCBTN.png",El 33
+https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8
+
+#EXTINF:-1 group-title="Música" tvg-id="Radio3.es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/RNE_Radio_3_2026.svg/500px-RNE_Radio_3_2026.svg.png",Radio 3
+https://rtvelivestream.rtve.es/rtvesec/rne/rne3_main.m3u8
+
+#EXTINF:-1 group-title="Desporto" tvg-id="Esport.3.es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png",Esport3
+https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+
+#EXTINF:-1 group-title="Desporto" tvg-id="RealMadridTVEnglish.es" tvg-logo="https://i.imgur.com/5pMo7dL.png",Real Madrid TV (English)
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
+
+#EXTINF:-1 group-title="Filmes" tvg-id="BOM.Cine.es" tvg-logo="https://bomcine.com/img/ico/logo-bom-negro.svg",Bom Cine
+https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
+
+#EXTINF:-1 group-title="Filmes" tvg-id="Squirrel.es" tvg-logo="https://i.imgur.com/9y8VcBr.png",Squirrel
+https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+
+#EXTINF:-1 group-title="Filmes" tvg-id="Squirrel.2.es" tvg-logo="https://i.imgur.com/BDv4ubA.png",Squirrel 2
+https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
+
+#EXTINF:-1 group-title="Filmes" tvg-id="Cine.Friki.es" tvg-logo="https://i.imgur.com/b3Ospym.png",Cine Friki
+https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8
+
+#EXTINF:-1 group-title="Filmes" tvg-id="CineWestern.es" tvg-logo="https://i.imgur.com/2UROzSc.png",Cine Western
+https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
+
+#EXTINF:-1 group-title="Séries" tvg-id="TodoNovelas.es" tvg-logo="https://i.imgur.com/NuYwGok.png",Todo Novelas
+https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
+
+#EXTINF:-1 group-title="Séries" tvg-id="3CatPlatsbruts.es" tvg-logo="https://i.imgur.com/49ZENis.png",Plats bruts
+https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
+
+#EXTINF:-1 group-title="Infantil" tvg-id="Clan.es" tvg-logo="https://i.ibb.co/vv3FC2Nv/clan.png",Clan
+https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
+
+#EXTINF:-1 group-title="Documentários" tvg-id="Historia.es" tvg-logo="https://i.imgur.com/VUy8xIG.png",Historia
+https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
+
+#EXTINF:-1 group-title="Documentários" tvg-id="LoveThePlanet.es" tvg-logo="https://i.imgur.com/RBcD49X.png",Love The Planet
+https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8
+
+#EXTINF:-1 group-title="Institucional" tvg-id="CanalParlamento.es" tvg-logo="https://i.imgur.com/BUO0wH6.png",Canal Parlamento
+https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8
+
+#EXTINF:-1 group-title="Religião" tvg-id="TBNEspana.es" tvg-logo="https://i.imgur.com/oGvsUH9.png",TBN España
+https://edge.xn--tbnespaa-j3a.es/LiveApp/streams/tbnlive.m3u8
